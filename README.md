@@ -171,27 +171,6 @@ Model 5	0.952
 
 
 The results indicate that adding more financial and categorical variables significantly improves predictive performance.
-
-
----
-
-How to Run the Project
-
-1. Clone Repository
-
-git clone https://github.com/your-username/loan-interest-rate-analysis.git
-
-2. Install Dependencies
-
-pip install -r requirements.txt
-
-3. Run Notebook
-
-Open Jupyter Notebook or Google Colab and run:
-
-loan_interest_analysis.ipynb
-
-
 ---
 
 Conclusion
